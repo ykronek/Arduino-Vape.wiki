@@ -7,6 +7,7 @@ Welcome to the Arduino-Vape wiki!
 * left button -    arduino pin A0
 * right button -   arduino pin A1
 * center button -  arduino pin A2
+Each pin can be reassigned, but you need to specify this in the code
 ## Support only 1s li-ion or li-po battery(3.2-4.2v)
 Battery sensor can measure only up to 5v. For more, you need add a voltage divider and indicate this in code.
 ## ATTENTION, protection against short circuit, overcharge and overdischarge is not present! for now)
