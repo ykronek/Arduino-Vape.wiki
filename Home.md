@@ -8,8 +8,8 @@ Welcome to the Arduino-Vape wiki!
 * right button -   arduino pin A1
 * center button -  arduino pin A2
 * arduino to lcd nokia5110 wiring you can find in code)
-> Each pin can be reassigned, but you need to specify this in the code, do not forget that the mosfet must be connected to the PWM pin
+> каждый пин можно переназначит, но это нужно указать в коде. Пин мосфета нужно подключить к пину с подднржкой ШИМ
 ## Support only 1s li-ion or li-po battery(3.2-4.2v)
 Battery sensor can measure only up to 5v. For more, you need add a voltage divider and indicate this in code.
-## ATTENTION, protection against short circuit and overcharge is not present! for now) Overdischarge since 1.2.0.beta
+## ATTENTION, protection against short circuit and overcharge is not present! for now) Защита от переразряда начиная с 1.2.0.beta
 now latest version is 1.8.1.1.beta
