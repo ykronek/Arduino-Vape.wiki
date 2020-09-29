@@ -1,4 +1,3 @@
-Welcome to the Arduino-Vape wiki!
 # It's my own vape based on arduino and lcd5110.
 * fire buttton -   arduino pin D8
 * Mosfet -         arduino pin D6
